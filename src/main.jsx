@@ -31,7 +31,7 @@ function Card({ item, open, liked, toggle }) {
   return (
     <article>
       <button className="product" onClick={open}>
-        <img src={'/' + item.id + '.webp'} alt="" />
+        <img src={'./' + item.id + '.webp'} alt="" />
         <span>{item.name}</span>
         <span>{money(item.price)}</span>
       </button>
@@ -155,7 +155,7 @@ function App() {
           aria-label="Цветочная мастерская. Смотреть коллекцию"
         >
           <img
-            src="/hero.webp"
+            src="./hero.webp"
             alt="Цветочная мастерская. Смотреть коллекцию"
           />
         </a>
@@ -275,7 +275,7 @@ function App() {
             <>
               <img
                 className="detail"
-                src={'/' + current.id + '.webp'}
+                src={'./' + current.id + '.webp'}
                 alt={current.name}
               />
               <p>

@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
-import products from './products.json'
+import products from './public/products.json'
 
 function api(server) {
   server.middlewares.use('/api/bouquets', (req, res) => {
@@ -8,6 +8,7 @@ function api(server) {
   })
 }
 export default defineConfig({
+  base: './',
   plugins: [
     { name: 'catalog', configureServer: api, configurePreviewServer: api },
   ],
